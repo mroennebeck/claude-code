@@ -1,0 +1,19 @@
+{
+  "name": "kontingent-schoner",
+  "version": "0.1.0",
+  "description": "Einfache Fragen und Kleinkram beantwortet das kleine Modell, richtige Arbeit das große; die Statuszeile zeigt bei jeder Antwort, welches Modell sie gegeben hat.",
+  "userConfig": {
+    "kleinesModell": {
+      "type": "string",
+      "title": "Kleines Modell",
+      "description": "Alias oder Modell-ID für Kleinkram, z. B. haiku.",
+      "default": "haiku"
+    },
+    "kontextGrenze": {
+      "type": "number",
+      "title": "Kontextgrenze für das kleine Modell (Tokens)",
+      "description": "Ist das Gespräch größer, bleibt es beim großen Modell: ein Wechsel müsste den ganzen Verlauf neu einlesen.",
+      "default": 100000
+    }
+  }
+}
